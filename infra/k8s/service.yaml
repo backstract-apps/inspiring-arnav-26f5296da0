@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: inspiring-arnav-26f5296da0-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: inspiring-arnav-26f5296da0
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
